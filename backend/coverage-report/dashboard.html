@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <title>Dashboard for C:\Users\USER\Desktop\INTERNSHIP_NISHANG\PROJECT\FOODIE\backend\app</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="_css/bootstrap.min.css?v=12.5.10" rel="stylesheet" type="text/css">
+  <link href="_css/billboard.min.css?v=12.5.10" rel="stylesheet" type="text/css">
+  <link href="_css/style.css?v=12.5.10" rel="stylesheet" type="text/css">
+  <link href="_css/custom.css" rel="stylesheet" type="text/css">
+ </head>
+ <body>
+  <header>
+   <div class="container-fluid">
+    <div class="row">
+     <div class="col-md-12">
+      <nav aria-label="breadcrumb">
+       <ol class="breadcrumb">
+         <li class="breadcrumb-item"><a href="index.html">C:\Users\USER\Desktop\INTERNSHIP_NISHANG\PROJECT\FOODIE\backend\app</a></li>
+         <li class="breadcrumb-item active">(Dashboard)</li>
+
+       </ol>
+      </nav>
+     </div>
+    </div>
+   </div>
+  </header>
+  <div class="container-fluid">
+   <div class="row">
+    <div class="col-md-12">
+     <h2>Classes</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="classesCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="classComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Models/DeliveryAddress.php.html#8">App\Models\DeliveryAddress</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/Assistant/UnavailableAssistantProvider.php.html#9">App\Services\Assistant\UnavailableAssistantProvider</a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AssistantController.php.html#21">App\Http\Controllers\Api\AssistantController</a></td><td class="text-right">16%</td></tr>
+       <tr><td><a href="Models/MenuCategory.php.html#8">App\Models\MenuCategory</a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Models/OrderItem.php.html#8">App\Models\OrderItem</a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Models/OrderStatusHistory.php.html#9">App\Models\OrderStatusHistory</a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/PublicCatalogController.php.html#19">App\Http\Controllers\Api\PublicCatalogController</a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Http/Middleware/LogApiRequest.php.html#13">App\Http\Middleware\LogApiRequest</a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#26">App\Http\Controllers\Api\ManagerController</a></td><td class="text-right">84%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#20">App\Http\Controllers\Api\AuthController</a></td><td class="text-right">86%</td></tr>
+       <tr><td><a href="Support/FoodieSerializer.php.html#12">App\Support\FoodieSerializer</a></td><td class="text-right">89%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Class</th>
+         <th class="text-right">Coverage</th>
+         <th class="text-right">Complexity</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Http/Controllers/Api/AssistantController.php.html#21">App\Http\Controllers\Api\AssistantController</a></td><td class="text-right">16.3%</td><td class="text-right">11</td><td class="text-right">81</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#26">App\Http\Controllers\Api\ManagerController</a></td><td class="text-right">84.1%</td><td class="text-right">44</td><td class="text-right">51</td></tr>
+       <tr><td><a href="Http/Controllers/Api/PublicCatalogController.php.html#19">App\Http\Controllers\Api\PublicCatalogController</a></td><td class="text-right">75.0%</td><td class="text-right">29</td><td class="text-right">42</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#20">App\Http\Controllers\Api\AuthController</a></td><td class="text-right">86.2%</td><td class="text-right">26</td><td class="text-right">27</td></tr>
+       <tr><td><a href="Support/FoodieSerializer.php.html#12">App\Support\FoodieSerializer</a></td><td class="text-right">89.1%</td><td class="text-right">10</td><td class="text-right">10</td></tr>
+       <tr><td><a href="Http/Middleware/LogApiRequest.php.html#13">App\Http\Middleware\LogApiRequest</a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-12">
+     <h2 style="margin-top: 3rem;">Methods</h2>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3>Coverage Distribution</h3>
+     <div id="methodsCoverageDistribution" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3>Complexity</h3>
+     <div id="methodComplexity" style="height: 300px;">
+       <svg></svg>
+     </div>
+    </div>
+   </div>
+   <div class="row">
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Insufficient Coverage</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Http/Controllers/Api/AssistantController.php.html#89"><abbr title="App\Http\Controllers\Api\AssistantController::customerContext">customerContext</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AssistantController.php.html#123"><abbr title="App\Http\Controllers\Api\AssistantController::managerContext">managerContext</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#51"><abbr title="App\Http\Controllers\Api\AuthController::customerLogin">customerLogin</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#81"><abbr title="App\Http\Controllers\Api\AuthController::logout">logout</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#91"><abbr title="App\Http\Controllers\Api\AuthController::customerProfile">customerProfile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#96"><abbr title="App\Http\Controllers\Api\AuthController::managerProfile">managerProfile</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#103"><abbr title="App\Http\Controllers\Api\ManagerController::menuItems">menuItems</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/PublicCatalogController.php.html#87"><abbr title="App\Http\Controllers\Api\PublicCatalogController::categories">categories</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/PublicCatalogController.php.html#168"><abbr title="App\Http\Controllers\Api\PublicCatalogController::nextOpenAt">nextOpenAt</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/DeliveryAddress.php.html#14"><abbr title="App\Models\DeliveryAddress::customer">customer</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/MenuCategory.php.html#19"><abbr title="App\Models\MenuCategory::items">items</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/OrderItem.php.html#19"><abbr title="App\Models\OrderItem::meal">meal</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Models/OrderStatusHistory.php.html#22"><abbr title="App\Models\OrderStatusHistory::order">order</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/Assistant/UnavailableAssistantProvider.php.html#11"><abbr title="App\Services\Assistant\UnavailableAssistantProvider::respond">respond</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Services/Assistant/UnavailableAssistantProvider.php.html#16"><abbr title="App\Services\Assistant\UnavailableAssistantProvider::isConfigured">isConfigured</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Support/FoodieSerializer.php.html#37"><abbr title="App\Support\FoodieSerializer::category">category</abbr></a></td><td class="text-right">0%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AssistantController.php.html#38"><abbr title="App\Http\Controllers\Api\AssistantController::chat">chat</abbr></a></td><td class="text-right">23%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/PublicCatalogController.php.html#25"><abbr title="App\Http\Controllers\Api\PublicCatalogController::health">health</abbr></a></td><td class="text-right">35%</td></tr>
+       <tr><td><a href="Support/ApiExceptionRenderer.php.html#77"><abbr title="App\Support\ApiExceptionRenderer::httpException">httpException</abbr></a></td><td class="text-right">50%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#368"><abbr title="App\Http\Controllers\Api\ManagerController::categoryOrFail">categoryOrFail</abbr></a></td><td class="text-right">66%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#258"><abbr title="App\Http\Controllers\Api\ManagerController::updateStoreStatus">updateStoreStatus</abbr></a></td><td class="text-right">71%</td></tr>
+       <tr><td><a href="Http/Middleware/LogApiRequest.php.html#15"><abbr title="App\Http\Middleware\LogApiRequest::handle">handle</abbr></a></td><td class="text-right">75%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#157"><abbr title="App\Http\Controllers\Api\ManagerController::updateMenuItem">updateMenuItem</abbr></a></td><td class="text-right">79%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#141"><abbr title="App\Http\Controllers\Api\AuthController::resetPassword">resetPassword</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#32"><abbr title="App\Http\Controllers\Api\ManagerController::dashboard">dashboard</abbr></a></td><td class="text-right">83%</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#384"><abbr title="App\Http\Controllers\Api\ManagerController::uniqueSlug">uniqueSlug</abbr></a></td><td class="text-right">87%</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+    <div class="col-md-6">
+     <h3 style="margin-top: 2rem;">Project Risks</h3>
+     <div class="scrollbox">
+      <table class="table">
+       <thead>
+        <tr>
+         <th>Method</th>
+         <th class="text-right">Coverage</th>
+         <th class="text-right">Complexity</th>
+         <th class="text-right"><abbr title="Change Risk Anti-Patterns (CRAP) Index">CRAP</abbr></th>
+        </tr>
+       </thead>
+       <tbody>
+       <tr><td><a href="Http/Controllers/Api/PublicCatalogController.php.html#168"><abbr title="App\Http\Controllers\Api\PublicCatalogController::nextOpenAt">nextOpenAt</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">6</td><td class="text-right">42</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AssistantController.php.html#38"><abbr title="App\Http\Controllers\Api\AssistantController::chat">chat</abbr></a></td><td class="text-right">23.1%</td><td class="text-right">5</td><td class="text-right">16</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#157"><abbr title="App\Http\Controllers\Api\ManagerController::updateMenuItem">updateMenuItem</abbr></a></td><td class="text-right">79.5%</td><td class="text-right">12</td><td class="text-right">13</td></tr>
+       <tr><td><a href="Support/ApiExceptionRenderer.php.html#77"><abbr title="App\Support\ApiExceptionRenderer::httpException">httpException</abbr></a></td><td class="text-right">50.0%</td><td class="text-right">7</td><td class="text-right">13</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#81"><abbr title="App\Http\Controllers\Api\AuthController::logout">logout</abbr></a></td><td class="text-right">0.0%</td><td class="text-right">3</td><td class="text-right">12</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#32"><abbr title="App\Http\Controllers\Api\ManagerController::dashboard">dashboard</abbr></a></td><td class="text-right">83.6%</td><td class="text-right">8</td><td class="text-right">8</td></tr>
+       <tr><td><a href="Http/Controllers/Api/AuthController.php.html#141"><abbr title="App\Http\Controllers\Api\AuthController::resetPassword">resetPassword</abbr></a></td><td class="text-right">83.3%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Http/Middleware/LogApiRequest.php.html#15"><abbr title="App\Http\Middleware\LogApiRequest::handle">handle</abbr></a></td><td class="text-right">75.0%</td><td class="text-right">5</td><td class="text-right">5</td></tr>
+       <tr><td><a href="Http/Controllers/Api/PublicCatalogController.php.html#25"><abbr title="App\Http\Controllers\Api\PublicCatalogController::health">health</abbr></a></td><td class="text-right">35.7%</td><td class="text-right">2</td><td class="text-right">3</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#258"><abbr title="App\Http\Controllers\Api\ManagerController::updateStoreStatus">updateStoreStatus</abbr></a></td><td class="text-right">71.4%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#368"><abbr title="App\Http\Controllers\Api\ManagerController::categoryOrFail">categoryOrFail</abbr></a></td><td class="text-right">66.7%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+       <tr><td><a href="Http/Controllers/Api/ManagerController.php.html#384"><abbr title="App\Http\Controllers\Api\ManagerController::uniqueSlug">uniqueSlug</abbr></a></td><td class="text-right">87.5%</td><td class="text-right">2</td><td class="text-right">2</td></tr>
+
+       </tbody>
+      </table>
+     </div>
+    </div>
+   </div>
+   <footer>
+    <hr/>
+    <p>
+     <small>Generated by <a href="https://github.com/sebastianbergmann/php-code-coverage" target="_top">php-code-coverage 12.5.10</a> using <a href="https://www.php.net/" target="_top">PHP 8.5.13</a> and <a href="https://phpunit.de/">PHPUnit 12.5.50</a> at Sat Dec 19 15:37:33 UTC 2026.</small>
+    </p>
+   </footer>
+  </div>
+  <script src="_js/billboard.pkgd.min.js?v=12.5.10" type="text/javascript"></script>
+  <script type="application/json" id="complexity_class">[[0,1,"Models\/DeliveryAddress.php.html#8","App\\Models\\DeliveryAddress","2"],[0,2,"Services\/Assistant\/UnavailableAssistantProvider.php.html#9","App\\Services\\Assistant\\UnavailableAssistantProvider","6"],[16.3265306122449,11,"Http\/Controllers\/Api\/AssistantController.php.html#21","App\\Http\\Controllers\\Api\\AssistantController","81.88"],[50,2,"Models\/MenuCategory.php.html#8","App\\Models\\MenuCategory","2.50"],[50,2,"Models\/OrderItem.php.html#8","App\\Models\\OrderItem","2.50"],[50,2,"Models\/OrderStatusHistory.php.html#9","App\\Models\\OrderStatusHistory","2.50"],[75,29,"Http\/Controllers\/Api\/PublicCatalogController.php.html#19","App\\Http\\Controllers\\Api\\PublicCatalogController","42.14"],[75,5,"Http\/Middleware\/LogApiRequest.php.html#13","App\\Http\\Middleware\\LogApiRequest","5.39"],[84.07407407407408,44,"Http\/Controllers\/Api\/ManagerController.php.html#26","App\\Http\\Controllers\\Api\\ManagerController","51.82"],[86.20689655172413,26,"Http\/Controllers\/Api\/AuthController.php.html#20","App\\Http\\Controllers\\Api\\AuthController","27.77"],[89.0625,10,"Support\/FoodieSerializer.php.html#12","App\\Support\\FoodieSerializer","10.13"],[92.98245614035088,17,"Support\/ApiExceptionRenderer.php.html#16","App\\Support\\ApiExceptionRenderer","17.10"],[95.23809523809523,6,"Providers\/AppServiceProvider.php.html#14","App\\Providers\\AppServiceProvider","6"],[95.55555555555556,13,"Services\/Assistant\/ConfiguredAssistantProvider.php.html#10","App\\Services\\Assistant\\ConfiguredAssistantProvider","13"],[98.6013986013986,19,"Http\/Controllers\/Api\/CustomerController.php.html#21","App\\Http\\Controllers\\Api\\CustomerController","19"],[100,6,"Console\/Commands\/CreateManagerCommand.php.html#9","App\\Console\\Commands\\CreateManagerCommand","6"],[100,0,"Enums\/ApiErrorCode.php.html#5","App\\Enums\\ApiErrorCode","0"],[100,7,"Enums\/OrderStatus.php.html#5","App\\Enums\\OrderStatus","7"],[100,0,"Enums\/UserRole.php.html#5","App\\Enums\\UserRole","0"],[100,1,"Exceptions\/ApiException.php.html#8","App\\Exceptions\\ApiException","1"],[100,0,"Http\/Controllers\/Controller.php.html#5","App\\Http\\Controllers\\Controller","0"],[100,3,"Http\/Middleware\/EnsureUserRole.php.html#11","App\\Http\\Middleware\\EnsureUserRole","3"],[100,5,"Models\/FoodOrder.php.html#10","App\\Models\\FoodOrder","5"],[100,2,"Models\/MenuItem.php.html#8","App\\Models\\MenuItem","2"],[100,1,"Models\/StoreHour.php.html#7","App\\Models\\StoreHour","1"],[100,1,"Models\/StoreSetting.php.html#7","App\\Models\\StoreSetting","1"],[100,3,"Models\/User.php.html#16","App\\Models\\User","3"],[100,41,"Support\/OpenApiDocument.php.html#5","App\\Support\\OpenApiDocument","41"]]</script>
+  <script type="application/json" id="complexity_method">[[0,1,"Http\/Controllers\/Api\/AssistantController.php.html#89","App\\Http\\Controllers\\Api\\AssistantController::customerContext","2"],[0,1,"Http\/Controllers\/Api\/AssistantController.php.html#123","App\\Http\\Controllers\\Api\\AssistantController::managerContext","2"],[0,1,"Http\/Controllers\/Api\/AuthController.php.html#51","App\\Http\\Controllers\\Api\\AuthController::customerLogin","2"],[0,3,"Http\/Controllers\/Api\/AuthController.php.html#81","App\\Http\\Controllers\\Api\\AuthController::logout","12"],[0,1,"Http\/Controllers\/Api\/AuthController.php.html#91","App\\Http\\Controllers\\Api\\AuthController::customerProfile","2"],[0,1,"Http\/Controllers\/Api\/AuthController.php.html#96","App\\Http\\Controllers\\Api\\AuthController::managerProfile","2"],[0,1,"Http\/Controllers\/Api\/ManagerController.php.html#103","App\\Http\\Controllers\\Api\\ManagerController::menuItems","2"],[0,1,"Http\/Controllers\/Api\/PublicCatalogController.php.html#87","App\\Http\\Controllers\\Api\\PublicCatalogController::categories","2"],[0,6,"Http\/Controllers\/Api\/PublicCatalogController.php.html#168","App\\Http\\Controllers\\Api\\PublicCatalogController::nextOpenAt","42"],[0,1,"Models\/DeliveryAddress.php.html#14","App\\Models\\DeliveryAddress::customer","2"],[0,1,"Models\/MenuCategory.php.html#19","App\\Models\\MenuCategory::items","2"],[0,1,"Models\/OrderItem.php.html#19","App\\Models\\OrderItem::meal","2"],[0,1,"Models\/OrderStatusHistory.php.html#22","App\\Models\\OrderStatusHistory::order","2"],[0,1,"Services\/Assistant\/UnavailableAssistantProvider.php.html#11","App\\Services\\Assistant\\UnavailableAssistantProvider::respond","2"],[0,1,"Services\/Assistant\/UnavailableAssistantProvider.php.html#16","App\\Services\\Assistant\\UnavailableAssistantProvider::isConfigured","2"],[0,1,"Support\/FoodieSerializer.php.html#37","App\\Support\\FoodieSerializer::category","2"],[23.076923076923077,5,"Http\/Controllers\/Api\/AssistantController.php.html#38","App\\Http\\Controllers\\Api\\AssistantController::chat","16.38"],[35.714285714285715,2,"Http\/Controllers\/Api\/PublicCatalogController.php.html#25","App\\Http\\Controllers\\Api\\PublicCatalogController::health","3.06"],[50,7,"Support\/ApiExceptionRenderer.php.html#77","App\\Support\\ApiExceptionRenderer::httpException","13.12"],[66.66666666666666,2,"Http\/Controllers\/Api\/ManagerController.php.html#368","App\\Http\\Controllers\\Api\\ManagerController::categoryOrFail","2.15"],[71.42857142857143,2,"Http\/Controllers\/Api\/ManagerController.php.html#258","App\\Http\\Controllers\\Api\\ManagerController::updateStoreStatus","2.09"],[75,5,"Http\/Middleware\/LogApiRequest.php.html#15","App\\Http\\Middleware\\LogApiRequest::handle","5.39"],[79.48717948717949,12,"Http\/Controllers\/Api\/ManagerController.php.html#157","App\\Http\\Controllers\\Api\\ManagerController::updateMenuItem","13.24"],[83.33333333333334,5,"Http\/Controllers\/Api\/AuthController.php.html#141","App\\Http\\Controllers\\Api\\AuthController::resetPassword","5.12"],[83.60655737704919,8,"Http\/Controllers\/Api\/ManagerController.php.html#32","App\\Http\\Controllers\\Api\\ManagerController::dashboard","8.28"],[87.5,2,"Http\/Controllers\/Api\/ManagerController.php.html#384","App\\Http\\Controllers\\Api\\ManagerController::uniqueSlug","2.01"],[90.9090909090909,2,"Http\/Controllers\/Api\/ManagerController.php.html#115","App\\Http\\Controllers\\Api\\ManagerController::createMenuItem","2.00"],[91.42857142857143,7,"Http\/Controllers\/Api\/ManagerController.php.html#213","App\\Http\\Controllers\\Api\\ManagerController::updateHours","7.03"],[93.33333333333333,5,"Providers\/AppServiceProvider.php.html#29","App\\Providers\\AppServiceProvider::boot","5.01"],[94.5945945945946,5,"Services\/Assistant\/ConfiguredAssistantProvider.php.html#28","App\\Services\\Assistant\\ConfiguredAssistantProvider::respond","5.00"],[94.73684210526315,2,"Support\/FoodieSerializer.php.html#49","App\\Support\\FoodieSerializer::meal","2.00"],[95.65217391304348,4,"Support\/FoodieSerializer.php.html#91","App\\Support\\FoodieSerializer::order","4"],[96.15384615384616,5,"Http\/Controllers\/Api\/ManagerController.php.html#321","App\\Http\\Controllers\\Api\\ManagerController::updateOrderStatus","5"],[97.2972972972973,4,"Http\/Controllers\/Api\/PublicCatalogController.php.html#99","App\\Http\\Controllers\\Api\\PublicCatalogController::items","4"],[97.5609756097561,11,"Http\/Controllers\/Api\/CustomerController.php.html#66","App\\Http\\Controllers\\Api\\CustomerController::placeOrder","11"],[100,6,"Console\/Commands\/CreateManagerCommand.php.html#15","App\\Console\\Commands\\CreateManagerCommand::handle","6"],[100,6,"Enums\/OrderStatus.php.html#17","App\\Enums\\OrderStatus::nextStatuses","6"],[100,1,"Enums\/OrderStatus.php.html#28","App\\Enums\\OrderStatus::mayAdvanceTo","1"],[100,1,"Exceptions\/ApiException.php.html#10","App\\Exceptions\\ApiException::__construct","1"],[100,1,"Http\/Controllers\/Api\/AssistantController.php.html#23","App\\Http\\Controllers\\Api\\AssistantController::__construct","1"],[100,1,"Http\/Controllers\/Api\/AssistantController.php.html#28","App\\Http\\Controllers\\Api\\AssistantController::customerChat","1"],[100,1,"Http\/Controllers\/Api\/AssistantController.php.html#33","App\\Http\\Controllers\\Api\\AssistantController::managerChat","1"],[100,1,"Http\/Controllers\/Api\/AssistantController.php.html#75","App\\Http\\Controllers\\Api\\AssistantController::unavailable","1"],[100,1,"Http\/Controllers\/Api\/AuthController.php.html#22","App\\Http\\Controllers\\Api\\AuthController::__construct","1"],[100,1,"Http\/Controllers\/Api\/AuthController.php.html#24","App\\Http\\Controllers\\Api\\AuthController::register","1"],[100,1,"Http\/Controllers\/Api\/AuthController.php.html#56","App\\Http\\Controllers\\Api\\AuthController::managerLogin","1"],[100,1,"Http\/Controllers\/Api\/AuthController.php.html#61","App\\Http\\Controllers\\Api\\AuthController::sendCustomerPasswordResetLink","1"],[100,1,"Http\/Controllers\/Api\/AuthController.php.html#66","App\\Http\\Controllers\\Api\\AuthController::sendManagerPasswordResetLink","1"],[100,1,"Http\/Controllers\/Api\/AuthController.php.html#71","App\\Http\\Controllers\\Api\\AuthController::resetCustomerPassword","1"],[100,1,"Http\/Controllers\/Api\/AuthController.php.html#76","App\\Http\\Controllers\\Api\\AuthController::resetManagerPassword","1"],[100,6,"Http\/Controllers\/Api\/AuthController.php.html#101","App\\Http\\Controllers\\Api\\AuthController::login","6"],[100,2,"Http\/Controllers\/Api\/AuthController.php.html#122","App\\Http\\Controllers\\Api\\AuthController::sendPasswordResetLink","2"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#23","App\\Http\\Controllers\\Api\\CustomerController::__construct","1"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#25","App\\Http\\Controllers\\Api\\CustomerController::addresses","1"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#36","App\\Http\\Controllers\\Api\\CustomerController::saveAddress","1"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#45","App\\Http\\Controllers\\Api\\CustomerController::updateAddress","1"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#59","App\\Http\\Controllers\\Api\\CustomerController::deleteAddress","1"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#168","App\\Http\\Controllers\\Api\\CustomerController::orders","1"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#192","App\\Http\\Controllers\\Api\\CustomerController::order","1"],[100,1,"Http\/Controllers\/Api\/CustomerController.php.html#212","App\\Http\\Controllers\\Api\\CustomerController::addressRules","1"],[100,1,"Http\/Controllers\/Api\/ManagerController.php.html#30","App\\Http\\Controllers\\Api\\ManagerController::__construct","1"],[100,1,"Http\/Controllers\/Api\/ManagerController.php.html#287","App\\Http\\Controllers\\Api\\ManagerController::orders","1"],[100,1,"Http\/Controllers\/Api\/ManagerController.php.html#363","App\\Http\\Controllers\\Api\\ManagerController::storeStatus","1"],[100,1,"Http\/Controllers\/Api\/PublicCatalogController.php.html#23","App\\Http\\Controllers\\Api\\PublicCatalogController::__construct","1"],[100,4,"Http\/Controllers\/Api\/PublicCatalogController.php.html#46","App\\Http\\Controllers\\Api\\PublicCatalogController::status","4"],[100,6,"Http\/Controllers\/Api\/PublicCatalogController.php.html#63","App\\Http\\Controllers\\Api\\PublicCatalogController::isCurrentlyOpen","6"],[100,1,"Http\/Controllers\/Api\/PublicCatalogController.php.html#76","App\\Http\\Controllers\\Api\\PublicCatalogController::hours","1"],[100,1,"Http\/Controllers\/Api\/PublicCatalogController.php.html#144","App\\Http\\Controllers\\Api\\PublicCatalogController::item","1"],[100,3,"Http\/Controllers\/Api\/PublicCatalogController.php.html#158","App\\Http\\Controllers\\Api\\PublicCatalogController::hour","3"],[100,3,"Http\/Middleware\/EnsureUserRole.php.html#13","App\\Http\\Middleware\\EnsureUserRole::handle","3"],[100,1,"Models\/FoodOrder.php.html#16","App\\Models\\FoodOrder::casts","1"],[100,1,"Models\/FoodOrder.php.html#28","App\\Models\\FoodOrder::customer","1"],[100,1,"Models\/FoodOrder.php.html#33","App\\Models\\FoodOrder::address","1"],[100,1,"Models\/FoodOrder.php.html#38","App\\Models\\FoodOrder::items","1"],[100,1,"Models\/FoodOrder.php.html#43","App\\Models\\FoodOrder::timeline","1"],[100,1,"Models\/MenuCategory.php.html#14","App\\Models\\MenuCategory::casts","1"],[100,1,"Models\/MenuItem.php.html#14","App\\Models\\MenuItem::casts","1"],[100,1,"Models\/MenuItem.php.html#25","App\\Models\\MenuItem::category","1"],[100,1,"Models\/OrderItem.php.html#14","App\\Models\\OrderItem::casts","1"],[100,1,"Models\/OrderStatusHistory.php.html#17","App\\Models\\OrderStatusHistory::casts","1"],[100,1,"Models\/StoreHour.php.html#13","App\\Models\\StoreHour::casts","1"],[100,1,"Models\/StoreSetting.php.html#13","App\\Models\\StoreSetting::casts","1"],[100,1,"Models\/User.php.html#28","App\\Models\\User::casts","1"],[100,1,"Models\/User.php.html#37","App\\Models\\User::addresses","1"],[100,1,"Models\/User.php.html#42","App\\Models\\User::orders","1"],[100,1,"Providers\/AppServiceProvider.php.html#19","App\\Providers\\AppServiceProvider::register","1"],[100,1,"Services\/Assistant\/ConfiguredAssistantProvider.php.html#15","App\\Services\\Assistant\\ConfiguredAssistantProvider::__construct","1"],[100,7,"Services\/Assistant\/ConfiguredAssistantProvider.php.html#17","App\\Services\\Assistant\\ConfiguredAssistantProvider::isConfigured","7"],[100,10,"Support\/ApiExceptionRenderer.php.html#18","App\\Support\\ApiExceptionRenderer::render","10"],[100,2,"Support\/FoodieSerializer.php.html#17","App\\Support\\FoodieSerializer::user","2"],[100,1,"Support\/FoodieSerializer.php.html#76","App\\Support\\FoodieSerializer::address","1"],[100,19,"Support\/OpenApiDocument.php.html#10","App\\Support\\OpenApiDocument::document","19"],[100,7,"Support\/OpenApiDocument.php.html#287","App\\Support\\OpenApiDocument::queryParameters","7"],[100,15,"Support\/OpenApiDocument.php.html#308","App\\Support\\OpenApiDocument::requestSchema","15"]]</script>
+  <script type="text/javascript" defer>
+  const barLabels = [
+    '0%',
+    '0-10%',
+    '10-20%',
+    '20-30%',
+    '30-40%',
+    '40-50%',
+    '50-60%',
+    '60-70%',
+    '70-80%',
+    '80-90%',
+    '90-100%',
+    '100%'
+  ];
+  const barConfig = (name, fullName, values) => ({
+    axis: {
+      x: {
+        type: "category",
+        categories: barLabels,
+      },
+      y: {
+        label: {
+          text: `#${name}`,
+          position: 'outer-top',
+        },
+      },
+    },
+    bindto: `#${name}CoverageDistribution`,
+    data: {
+      columns: [
+        [fullName].concat(values),
+      ],
+      colors: {
+        [fullName]: "rgba(69, 114, 167, 0.75)",
+      },
+      type: "bar",
+    },
+    bar: {
+      width: {
+        ratio: 0.9,
+      },
+    },
+    grid: {
+      focus: {
+        show: false,
+      },
+      x: {
+        show: true,
+      },
+      y: {
+        show: true,
+      },
+    },
+    legend: {
+      show: false,
+    },
+    tooltip: {
+      contents: function (data) {
+        return `<table class="bb-tooltip"><tbody>
+            <tr><th colspan="2">Coverage ${barLabels[data[0].x]}</th></tr>
+            <tr><td class="value">${data[0].value} ${name}</td></tr>
+          </tbody></table>`;
+      },
+      grouped: false,
+    },
+  });
+  bb.generate(
+    barConfig('classes', "Class Coverage", [2,0,1,0,0,0,3,0,2,3,4,13])
+  );
+  bb.generate(
+    barConfig('methods', "Method Coverage", [16,0,0,1,1,0,1,1,3,3,9,59])
+  );
+
+  const scatterConfig = (name, complexityData) => ({
+    axis: {
+      x: {
+        label: {
+          text: 'Code Coverage (in percent)',
+          position: 'outer-right',
+        },
+        tick: {
+          values: [0, 20, 40, 60, 80, 100],
+        },
+      },
+      y: {
+        label: {
+          text: 'Cyclomatic Complexity',
+          position: 'outer-top',
+        },
+        min: 0,
+        padding: {
+          bottom: 0,
+          top: 5,
+        },
+      },
+    },
+    bindto: `#${name}Complexity`,
+    data: {
+      columns: [
+        ["complexity_x"].concat(complexityData.map(d => d[0])),
+        ["complexity"].concat(complexityData.map(d => d[1])),
+      ],
+      onclick: function(data, element) {
+        window.location = complexityData[data.index][2];
+      },
+      type: "scatter",
+      xs: {
+        "complexity": "complexity_x",
+      },
+    },
+    grid: {
+      focus: {
+        show: true,
+        y: true,
+      },
+      x: {
+        show: true,
+      },
+      y: {
+        show: true,
+      },
+    },
+    legend: {
+      show: false,
+    },
+    tooltip: {
+      contents: function (data) {
+        const coverage = Math.round(data[0].x);
+        const complexity = data[0].value;
+        const targetName = complexityData[data[0].index][3];
+        const crap = complexityData[data[0].index][4];
+        return `<table class="bb-tooltip"><tbody>
+            <tr><th colspan="2">${targetName}</th></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Coverage</td><td class="name">${coverage}%</td></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Complexity</td><td class="value">${complexity}</td></tr>
+            <tr class="bb-tooltip-name-complexity"><td>Crap</td><td class="value">${crap}</td></tr>
+          </tbody></table>`;
+      },
+      grouped: false,
+    },
+  });
+  const classComplexityData = JSON.parse(document.getElementById('complexity_class').textContent);
+  bb.generate(
+    scatterConfig("class", classComplexityData)
+  );
+  const methodComplexityData = JSON.parse(document.getElementById('complexity_method').textContent);
+  bb.generate(
+    scatterConfig("method", methodComplexityData),
+  );
+  </script>
+ </body>
+</html>
